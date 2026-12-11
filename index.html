@@ -4,21 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Taariq portfolio</title>
-    <link rel="stylesheet" href="styles/index.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
-    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link  rel="stylesheet" href="styles/onePage.css">
+    <link  rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link  href='https://fonts.googleapis.com/css?family=Poppins' rel='stylesheet'>
+    <link  href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link  href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap" rel="stylesheet">
+    <link  rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
 
 </head>
 <script async data-id="101496274" src="//static.getclicky.com/js"></script>
 
-<body>
+<body >
+
+
+    <div class = 'nav-menu'>
+        <i  onclick="menuIcon(event)" class="material-icons menu-icon">menu</i>
+
+        <div class="nav-links">
+            <a href="#portfolio">PORTFOLIO</a>
+            <a href="#about">ABOUT</a>
+            <a href="#contact">CONTACT</a>
+        </div>
+
+    </div>
 
     <section id = "hero">
 
-        <div id ="top-bar">
+        <!-- <div id ="top-bar">
 
             <div class = "bar-item">
                 <i class="material-icons">location_on</i>
@@ -30,7 +43,7 @@
                 <span>taariq.connect@gmail.com</span>
             </div>
 
-        </div>
+        </div> -->
 
 
         <div id = "hero-text"> 
@@ -39,283 +52,323 @@
                 Hi<span>,</span> I AM <br>
                 TAARIQ<span>.</span>
             </h2>
-            <h3>FULL STACK WEB DEVELOPER</h3>
+            <h3>
+                FRONTEND WEB DEVELOPER
+            </h3>
+
+
+        </div>
+
+    </section>
+
+    <section id="portfolio" >
+        
+        <h1 class = 'section-title' >FEATURED WORK</h1>
+
+        <div id = 'works-container'>
+
+
+
+
+            <div class="work">
+
+                <div class="excerpt">
+                    <a href="https://vivid-view-client.vercel.app/" class="work-title">Image sharing website</a>
+                    <p class = "excerpt-txt">website where can sign up and starts to upload photos for other users to interact with.
+                        <a href = "https://github.com/Reek555/VividView/tree/vercel">  go to github ↗</a>
+                    </p>
+                    <div style = "margin-top: 10px;">
+                        <button class = 'tag'> React </button>
+                        <button class = 'tag'> JavaScript </button> 
+                        <button class = 'tag'> HTML </button>
+                        <button class = 'tag'> CSS </button>
+                        <button class = 'tag'> UI design </button>
+
+
+                </div>
+                </div><div class = 'thumbnail'>
+                    <a href="https://vivid-view-client.vercel.app/">
+                        <img src="assets/vividviewScreen1.png">
+                    </a>
+                </div>
+
+            </div>
+
+
+            <div class="work" style="background: beige">
+
+
+                <div class = 'thumbnail'>
+                    <a href="https://github.com/Reek555/myDoctor-app">
+                        <img src="assets/Screenshot from 2026-12-10 22-10-15.png">
+                    </a>
+                </div>
+
+                <div class="excerpt">
+                    <a href="https://github.com/Reek555/myDoctor-app" class="work-title">MyDoctor mobile app</a>
+                    <p class = "excerpt-txt">a mobile app with react native for the user to search for doctors in his area.
+                        <a href = "https://github.com/Reek555/myDoctor-app">  go to github ↗</a>
+                    </p>
+                    <div style = "margin-top: 10px;">
+                        <button class = 'tag'> React Native </button>
+                        <button class = 'tag'> JavaScript </button> 
+
+                    </div>
+                </div>
+
+ 
+
+            </div>
+
+
+
+            <div class="work">
+
+                <div class="excerpt">
+                    <a href="https://github.com/Reek555/notes-project" class="work-title">Notes web app</a>
+                    <p class = "excerpt-txt">web app with react, it offers the functionality of storing data in browser 
+                        memory so the notes are not lost each time the user opens the site. 
+                        <a href="https://github.com/Reek555/notes-project">  go to github ↗</a> </p>
+                    <div style = "margin-top: 10px;">
+                        <button class = 'tag'> JavaScript </button>
+                        <button class = 'tag'> React </button> 
+                        <button class = 'tag'> HTML </button>
+                        <button class = 'tag'> CSS </button>
+
+                    </div>
+                </div><div class = 'thumbnail'>
+                    <a href="https://github.com/Reek555/notes-project">
+                        <img src="assets/Screenshot from 2024-06-13 17-05-41.png">
+                    </a>
+                </div>
+
+            </div>
+
+
+
+
+
 
         </div>
 
 
     </section>
 
-    <section id = "tabs"> 
+    <section id="about">
+                <h1 class = 'section-title' >MORE ABOUT ME</h1>
 
-        <div class = "nav-bar hero-tab-btns">        
-            <button 
-                class = 'tab-btn active-btn hero-btn' 
-                onclick="showTabContent(this, 'portfolio')"
-                >
-                    <i class="fa fa-briefcase"></i>
-                    Works
-            </button>
+                <p>
+Self-taught junior front-end web developer with strong skills in JavaScript and its frameworks (React.js and React Native) and the WordPress CMS;
 
-            <button 
-                class = 'tab-btn hero-btn'  
-                onclick="showTabContent(this, 'profile')"
-                >
-                    <i class="fa fa-user"></i>
-                    About
-            </button>
-        </div> 
+Through independent learning and hands-on experience with real-world projects, I have developed autonomy, organizational skills, and the ability to quickly learn new technologies necessary for front-end development.
 
-        <div id = "portfolio" class="tab-content">
+Passionate about creating web applications, I am eager to continue my professional development within a professional environment.
+                </p>
 
-                <div class = "work bordered">
-                    <a href = "works/aiBot.html">
-                    <img src="assets/Screenshot from 2025-06-19 21-04-09.png" alt="">
-                    <p>Telegram AI bot</p>
-                    </a>
-                    
-                    <p class="under-desc" style = "font-size: small;">
-                            My recent Project: An AI-powered Telegram bot that handles customer inquiries on behalf of a mobile store owner.
-                            * Provides specific answers based
-                    </p>
+    </section>
 
-                    <div style = "margin-top: 10px;">
-                        <button class = 'tag'> JavaScript </button>
-                        <button class = 'tag'> Node js </button> 
-                        <button class = 'tag'> Gemini API </button>
+    <section id="contact">
+                <h1 class = 'section-title' >CONTACT</h1>
+
+
+                <p>Feel free to reach out to me via those contact channels</p>
+
+
+
+                <div class="cards">
+                        
+                    <div class="card">
+                        <i class="material-icons card-icon" style = "color: green ; background: #beffbe;">local_phone</i>
+
+                        <div class="card-title"> Phone Call</div>
+
+                        <div class="card-under-title">call directly anytime</div>
+
+                        <hr>
+
+                        <div class="card-value" >
+                            <a href="#">000 000 000</a>
+                        </div>
+
+                    </div>
+
+
+                    <div class="card">
+                        <i  class="material-icons card-icon">email</i>
+
+                        <div class="card-title"> Email </div>
+
+                        <div class="card-under-title">send an email to this address</div>
+
+                        <hr>
+
+                        <div class="card-value" >
+                            <a href="mailto:taariq.connect@example.com">taariq.connect@gmail.com</a>
+                        </div>
+
+                    </div>
+
+                    <div class="card">
+                        <i class="material-icons card-icon" style = "color: purple; background: #ffd1ff;">location_on</i>
+
+                        <div class="card-title"> Message </div>
+
+                        <div class="card-under-title">send me a message.</div>
+
+                        <hr>
+
+                        <div class="card-value" >
+                            <a href="#">whatsapp</a>
+                        </div>
+
                     </div>
 
 
 
                 </div>
-                
-                <div class = "work">
-                    <a href="works/vividView.html">
-                    <img src="assets/vividviewScreen2.png" alt=""  >
-                    <p>vividveiw website</p>
-                    </a>
 
-                    <p class="under-desc" style = "font-size: small;">
-                        fullstack web application, website for uploading and sharing images between users
-
-                    </p>
-
-                    <div style = "margin-top: 10px;">
-                        <button class = 'tag'> JavaScript </button>
-                        <button class = 'tag'> REACT.js </button>
-                        <button class = 'tag'> Node js </button> 
-                        <button class = 'tag'> HTML </button>
-                        <button class = 'tag'> CSS </button>
-                        <button class = 'tag'> UI DESIGN </button>
-                        <button class = 'tag'> HEROKU </button>
-                        <button class = 'tag'> VERCEL </button>
-                    </div>
-
-
-                </div> 
-                
-                <div class = "work">
-                    <a href = "works/portfolio.html">
-                    <img src="assets/portfolio-thumb.png" alt="">
-                    <p> Portfolio Website</p>
-                    </a>
-
-                    <p class="under-desc" style = "font-size: small;">
-                         Portfolio Website, built with vanilla JavaScript, No frameworks used.
-
-                    </p>
-
-                    <div style = "margin-top: 10px;">
-                        <button class = 'tag'> UI DESIGN </button>
-                        <button class = 'tag'> JavaScript </button>
-                        <button class = 'tag'> CSS </button>
-                        <button class = 'tag'> HTML </button>
-
-
-                    </div>
-
-
-
-
-                </div>
-
-                <div class = "work bordered">
-                    <a href = "works/greeting.html">
-                        <img src="assets/image (73).png" alt=""  >
-                        <p>موقع لإنشاء بطاقات التهنئة</p>
-                    </a>
-
-
-
-                    <p class="under-desc" style = "font-size: small;">
-            موقع لإنشاء بطاقات التهنئة، يمكن تحميل بطاقة مخصصة بتصميم أنيق بالاسم الذي تريده بسرعة بدون الحاجة أدوات  لتعديل الصور، الموقع خفيف وسريع لأن 
-                    </p>
-
-                    <div style = "margin-top: 10px;">
-                        <button class = 'tag'> Node JS </button>
-                        <button class = 'tag'> JavaScript </button>
-                        <button class = 'tag'> CSS </button>
-                        <button class = 'tag'> HTML </button>
-                        <button class = 'tag'> VERCEL </button>
-
-                    </div>
-
-                 </div>
-
-
-                <div class = " work bordered">
-                    <a href = "works/doctorAPI.html">
-                        <img src="assets/work.png" alt=""  >
-                        <p> My doc API</p>
-                    </a>
-
-                    <p class="under-desc" style = "font-size: small;">
-                        RESTful api for a platform that links between patients and doctors, built with Express js and PostgreSQL for the database;
-
-                    </p>
-
-                    <div style = "margin-top: 10px;">
-                        <button class = 'tag'> JavaScript </button>
-                        <button class = 'tag'> Node js </button> 
-                        <button class = 'tag'> JWT </button> 
-                        <button class = 'tag'> PostgresSQL </button> 
-
-
-                    </div>
-
-
-
-                 </div>
-
-
-                <div class = "work">
-                    <a href = "works/moviesAPI.html">
-                        <img src="assets/Screenshot from 2025-11-19 21-02-17.png" alt=""  >
-                        <p> Movies API</p>
-                    </a>
-
-                    <p class="under-desc" style = "font-size: small;">
-                            REST API for movies application, users can find movies, give it a review, add it to their watchlist,
-                            check their profile, login is
-                    </p>
-
-                    <div style = "margin-top: 10px;">
-                        <button class = 'tag'> JavaScript </button>
-                        <button class = 'tag'> Node.js </button> 
-                        <button class = 'tag'> REST API </button>
-                        <button class = 'tag'> Express.js </button>
-                        <button class = 'tag'> MongoDB </button>
-
-                    </div>
-
-
-
-                 </div>
-
-
-        </div>
-
-        <div id = "profile" class="tab-content" >
-            <div id = 'bio'>
-                <p style = 'margin: 0; text-align: justify;'>
-                My name is Tariq, a developer from Morocco. I develop web applications using JavaScript and Node.js.
-                 I've worked on various projects, including both front-end and back-end development. 
-                 My goal is to deliver high-quality, valuable work. Please feel free to contact me.
-
-                </p>
-
-                <p style = "margin: 0; font-family: 'Cairo'; direction: rtl; margin-top: 27px; text-align: justify;">
-
-
-اسمي طارق مطور  من المغرب، أقوم بتطوير تطبيقات الويب ب JavaScript, Node.js، عملت على مشاريع مختلفة تشمل الواجهة الأمامية Frontend والواجهة الخلفية Backend، هدفي هو تحقيق عمل ذو جودة و ذو قيمة، تفضل بالتواص معي 
-                </p>
-
-            </div>
-            <div id = "links">
-
-                <a href = "mailto:taariq.connect@gmail.com" class = 'link-btn'> <i class="fa fa-envelope"></i>Email</a>
-                <a class = 'link-btn'title = "لم تتم إضافته بعد"> <i class="fa fa-whatsapp"></i> Whatsapp</a>
-                <a class = 'link-btn'title = "لم تتم إضافته بعد"> <i class="fa fa-linkedin"></i>Linkedin</a>
-                <a href ="https://github.com/Reek555" target = "_blank" class = 'link-btn'title = ""> <i class="fa fa-github"></i> GitHub </a>
-                <a  href = "https://drive.google.com/file/d/1Fjr5bwUp3eiXnmR_Cj4MCUX6GC7G-JU3/view?usp=sharing" target="_blank" class = 'link-btn'> <i class="fa fa-download"></i>  Download resume </a>
-
-
-            </div>
-
-
-
-        </div>  
 
 
     </section>
 
+    <footer id="footer">
 
-    <footer>
-        <p><span>&copy; </span>  taariq.connect@gmail.com</p>
+
+
+        <div id= 'res-soc'>
+
+            <div class="resume"  >
+
+                <div style = "color:white; margin-bottom: 12px;">Felix full stack web developer. </div>
+
+                <a  href = "https://drive.google.com/file/d/1Fjr5bwUp3eiXnmR_Cj4MCUX6GC7G-JU3/view?usp=sharing" 
+                    target="_blank" 
+                    class = 'resume-btn'> 
+
+                    <i class="material-icons">file_download</i> 
+                    Download resume 
+
+                </a>       
+            
+            </div>
+
+
+            <div class="social" >
+
+                <a  href = "https://github.com/Reek555?tab=repositories" target="_blank" class = "icons" > 
+                    <i class="bi bi-github"></i> 
+                    <div style = "color: white; margin-top: 6px; text-align: center; font-size: 14px;">GitHub</div>
+                </a>
+
+                <a  href = "#" target="_blank" class = "icons" > 
+                    <i class="bi bi-linkedin"></i> 
+                    <div style = "color: white; margin-top: 6px; text-align: center; font-size: 14px;">linkedin</div>
+                </a>
+
+                <a  href = "#" target="_blank" class = "icons" > 
+                    <i class="bi bi-twitter-x"></i> 
+                    <div style = "color: white; margin-top: 6px; text-align: center; font-size: 14px;">X</div>
+                </a>
+
+                <a  href = "#" target="_blank" class = "icons" > 
+                    <i class="bi bi-youtube"></i> 
+                    <div style = "color: white; margin-top: 6px; text-align: center; font-size: 14px;">Youtube</div>
+                </a>
+
+
+
+            </div>
+
+        </div>
+
+
+        <div class = 'copyright'>
+           &copy; all rights reserved.
+        </div>
+
     </footer>
 
 
     <script>
 
-
-        window.addEventListener('scroll', () => {
-
-            let tabButtons = document.querySelector('.nav-bar'); 
-            let buttons = document.querySelectorAll('.tab-btn')
+        document.addEventListener('click', function() {
 
 
-            if (window.scrollY == 0 ){
-                tabButtons.classList.add('hero-tab-btns')
+            let navLinks = document.querySelector(".nav-links")
 
-                for (let b of buttons) {
-                    b.classList.add('hero-btn')
-                }
+            let menuIcon = document.querySelector('.menu-icon')
 
-                return;
+            if (navLinks.classList.contains('shown')) {
+                navLinks.classList.remove('shown')
+                menuIcon.innerHTML = 'menu'
 
             }
 
-
-            tabButtons.classList.remove('hero-tab-btns')
-
-            for (let b of buttons) {
-                b.classList.remove('hero-btn')
-            }
 
         })
 
 
+        //mobile menue togle
+        function menuIcon (event) {
 
-        function showTabContent(button, tabId) {
+            event.stopPropagation();
+            let navLinks = document.querySelector(".nav-links")
 
-            let tabButtons = document.querySelector('.nav-bar'); 
-            let buttons = document.querySelectorAll('.tab-btn')
+            let menuIcon = document.querySelector('.menu-icon')
 
 
-            //
-            tabButtons.classList.remove('hero-tab-btns')
+            if (navLinks.classList.contains('shown')) {
+                navLinks.classList.remove('shown')
+                menuIcon.innerHTML = 'menu'
 
-            for (let b of buttons) {
-                b.classList.remove("hero-btn");
-                b.classList.remove('active-btn')
             }
-            button.classList.add('active-btn');
-
-
-            //hide all tabs and display one; 
-            let tabs = document.querySelectorAll('.tab-content');
-            for (let tab of tabs) {
-                tab.style.display = 'none';
-            }
-            const selectedTab = document.getElementById(tabId);
-            if (tabId == 'portfolio') selectedTab.style.display = 'flex';
             else {
-                    selectedTab.style.display = 'block'
-                }
+                navLinks.classList.add('shown')
+                menuIcon.innerHTML = 'close'
 
-            window.location = '#tabs'
+            }
+            
 
         }
+
+
+
+        const observer = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            // entry.isIntersecting is true when the element enters the viewport
+            if (entry.isIntersecting) {
+                console.log(1)
+
+                let links = document.querySelectorAll('.nav-links > a')
+                links.forEach (link => {
+
+                    if (link.getAttribute("href").substring(1) === entry.target.id) {
+                        link.classList.add('active')
+                    }
+                    else {
+
+                        link.classList.remove('active')
+
+                    }
+                })
+
+
+
+            // Optional: Add an 'active' class or update nav
+            }
+        });
+        }, {
+        threshold: 0.3 // Trigger when 60% of the element is visible
+        });
+
+        // 2. Tell it which elements to watch
+        document.querySelectorAll('#hero, #portfolio, #about, #contact').forEach(section => {
+        observer.observe(section);
+        });
+
+
+
+
 
 
 
@@ -329,9 +382,6 @@
 
 
 
-
-
-
-    
+        
 </body>
 </html
